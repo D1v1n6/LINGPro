@@ -1,0 +1,14 @@
+c:\Users\pjayd\LINGpro\bin\Debug\net9.0\LINGpro.exe
+c:\Users\pjayd\LINGpro\bin\Debug\net9.0\LINGpro.deps.json
+c:\Users\pjayd\LINGpro\bin\Debug\net9.0\LINGpro.runtimeconfig.json
+c:\Users\pjayd\LINGpro\bin\Debug\net9.0\LINGpro.dll
+c:\Users\pjayd\LINGpro\bin\Debug\net9.0\LINGpro.pdb
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\LINGpro.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\LINGpro.AssemblyInfoInputs.cache
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\LINGpro.AssemblyInfo.cs
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\LINGpro.csproj.CoreCompileInputs.cache
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\LINGpro.dll
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\refint\LINGpro.dll
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\LINGpro.pdb
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\LINGpro.genruntimeconfig.cache
+c:\Users\pjayd\LINGpro\obj\Debug\net9.0\ref\LINGpro.dll
